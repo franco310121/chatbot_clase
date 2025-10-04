@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FakeBot</string>
+    <string name="app_wrrite_message_here">Write your message here</string>
+</resources>
